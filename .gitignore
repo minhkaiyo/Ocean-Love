@@ -1,0 +1,4 @@
+node_modules/
+dist/
+three.js/
+fft-ocean/
